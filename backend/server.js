@@ -51,6 +51,7 @@ function haversineKm(lat1, lon1, lat2, lon2) {
   return R * c;
 }
 
+
 function toFloat(x) {
   const n = parseFloat(x);
   return Number.isFinite(n) ? n : null;
@@ -982,3 +983,4 @@ main().catch(err => {
   console.error('Startup failed:', err);
   process.exit(1);
 });
+
